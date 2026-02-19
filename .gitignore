@@ -10,6 +10,13 @@ clawhub-installed.json
 .DS_Store
 coverage/
 
+# Archive outputs
+*.zip
+*.tar.gz
+
+# Local extracted workspace
+paulisworld-openclaw-3d-main/
+
 # Runtime data
 pids/
 *.pid
