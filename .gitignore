@@ -9,3 +9,20 @@ clawhub-installed.json
 .env
 .DS_Store
 coverage/
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Office / beads store (runtime)
+office/
+beads-store.json
+
+# Local temp push artifacts
+_push*.txt
+_push.bat
+push_*.txt
+paulisworld-transformed/
+yappyverse-upgrade/
